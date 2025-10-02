@@ -5,7 +5,7 @@ const PROFILE_DATA = {
   role: "Student",
   age: 19,
   description: "A college student who want to gain more knowledge about programming, because sometimes i wanna be an developer",
-  imageUrl: "https://picsum.photos/id/1011/200/200" 
+  imageUrl: "/es.jpg" 
 };
 
 function ProfileCard() {

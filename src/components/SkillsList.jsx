@@ -2,9 +2,9 @@ import React from 'react';
 import styles from './SkillList.module.css'; 
 
 const MY_SKILLS = [
-  { name: 'C++', percent: '48%', color: 'blue' },
-  { name: 'Java', percent: '65%', color: 'green' },
-  { name: 'C#', percent: '55%', color: 'red' },
+  { name: 'Volleyball', color: 'blue' },
+  { name: 'Programming', color: 'green' },
+  { name: 'Gaming', color: 'red' },
 ];
 
 function SkillList() {
@@ -15,7 +15,6 @@ function SkillList() {
       <div className={styles.skillsGrid}>
         {MY_SKILLS.map((skill, index) => (
           <div key={index} className={styles.skillCard}>
-            <span className={styles.skillPercent}>{skill.percent}</span>
             <span className={styles.skillName}>{skill.name}</span>
           </div>
         ))}
